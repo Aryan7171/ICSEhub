@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ICSE Class 10 Study Hub - Complete notes, formulas, summaries and quick revision for all subjects">
+<meta name="keywords" content="ICSE Class 10, study notes, mathematics, physics, chemistry, biology, ICSE revision">
+<title>ICSE Class 10 Study Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f8f6f0;
+    --bg2: #ffffff;
+    --bg3: #f0ede4;
+    --text: #1a1410;
+    --text2: #4a4035;
+    --text3: #8a7a6a;
+    --accent: #e8501a;
+    --accent2: #f5a623;
+    --accent3: #2d7d4f;
+    --accent4: #2563eb;
+    --border: #e2ddd4;
+    --card-shadow: 0 4px 24px rgba(0,0,0,0.07);
+    --nav-h: 64px;
+  }
+  [data-theme="dark"] {
+    --bg: #0f0e0c;
+    --bg2: #1a1815;
+    --bg3: #231f1a;
+    --text: #f5f0e8;
+    --text2: #c8b89a;
+    --text3: #7a6a55;
+    --border: #2e2820;
+    --card-shadow: 0 4px 24px rgba(0,0,0,0.4);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.65;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    height: var(--nav-h);
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 16px;
+    padding: 0 24px;
+    backdrop-filter: blur(12px);
+    transition: background 0.3s;
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px; font-weight: 800;
+    color: var(--accent);
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--text); }
+  .nav-links {
+    display: flex; align-items: center; gap: 4px;
+    list-style: none; flex: 1; justify-content: center;
+    flex-wrap: wrap;
+  }
+  .nav-links a {
+    text-decoration: none; color: var(--text2);
+    font-size: 13px; font-weight: 500;
+    padding: 6px 12px; border-radius: 8px;
+    transition: all 0.2s;
+  }
+  .nav-links a:hover { background: var(--bg3); color: var(--accent); }
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+  .theme-btn {
+    width: 36px; height: 36px; border-radius: 50%;
+    border: 1.5px solid var(--border);
+    background: var(--bg3); cursor: pointer;
+    font-size: 16px; display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s; color: var(--text);
+  }
+  .theme-btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary {
+    background: var(--accent); color: #fff;
+    border: none; padding: 8px 18px; border-radius: 8px;
+    font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 13px;
+    cursor: pointer; transition: all 0.2s; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .btn-primary:hover { background: #c73d0f; transform: translateY(-1px); }
+  .hamburger { display: none; background: none; border: none; cursor: pointer; color: var(--text); font-size: 22px; }
+
+  /* ── LAYOUT ── */
+  main { margin-top: var(--nav-h); min-height: 100vh; }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, #1a0f05 0%, #2d1810 40%, #1a2840 100%);
+    padding: 90px 24px 80px;
+    text-align: center; position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(232,80,26,0.2); border: 1px solid rgba(232,80,26,0.4);
+    color: #f5a623; padding: 6px 16px; border-radius: 20px;
+    font-size: 12px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 58px); font-weight: 800;
+    color: #fff; line-height: 1.2; margin-bottom: 20px;
+    position: relative;
+  }
+  .hero h1 em { color: var(--accent2); font-style: normal; }
+  .hero p { color: rgba(255,255,255,0.65); font-size: 17px; max-width: 560px; margin: 0 auto 36px; }
+  .search-wrap {
+    max-width: 580px; margin: 0 auto 48px;
+    position: relative;
+  }
+  .search-wrap input {
+    width: 100%; padding: 16px 56px 16px 20px;
+    border-radius: 14px; border: 1.5px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.08); color: #fff;
+    font-family: 'DM Sans', sans-serif; font-size: 15px;
+    backdrop-filter: blur(8px);
+    outline: none; transition: all 0.2s;
+  }
+  .search-wrap input::placeholder { color: rgba(255,255,255,0.4); }
+  .search-wrap input:focus { border-color: var(--accent); background: rgba(255,255,255,0.12); }
+  .search-wrap button {
+    position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+    background: var(--accent); border: none; border-radius: 10px;
+    width: 38px; height: 38px; cursor: pointer; color: #fff; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+  .search-wrap button:hover { background: #c73d0f; }
+  .hero-stats {
+    display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;
+  }
+  .stat { text-align: center; }
+  .stat-num { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: var(--accent2); }
+  .stat-label { font-size: 12px; color: rgba(255,255,255,0.5); letter-spacing: 0.5px; }
+
+  /* ── SECTION STYLES ── */
+  section { padding: 70px 24px; }
+  .container { max-width: 1180px; margin: 0 auto; }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px; font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .section-sub { color: var(--text3); font-size: 15px; margin-bottom: 40px; }
+
+  /* ── SUBJECT CARDS ── */
+  .subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+  }
+  .subject-card {
+    background: var(--bg2);
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 20px;
+    cursor: pointer;
+    transition: all 0.25s;
+    text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .subject-card::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: var(--card-color);
+    opacity: 0; transition: opacity 0.25s;
+    border-radius: 16px;
+  }
+  .subject-card:hover { transform: translateY(-4px); box-shadow: var(--card-shadow); border-color: transparent; }
+  .subject-card:hover::before { opacity: 0.07; }
+  .subject-card:hover .subject-icon { transform: scale(1.12); }
+  .subject-icon {
+    font-size: 40px; margin-bottom: 12px; display: block;
+    transition: transform 0.25s;
+  }
+  .subject-card h3 { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+  .subject-card p { font-size: 12px; color: var(--text3); }
+  .subject-tag {
+    display: inline-block; font-size: 10px; font-weight: 600;
+    padding: 3px 10px; border-radius: 20px;
+    margin-top: 10px; letter-spacing: 0.5px;
+  }
+
+  /* ── CONTENT AREA ── */
+  .content-area { display: none; }
+  .content-area.active { display: block; }
+
+  /* sidebar + main split */
+  .study-layout {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 30px;
+    align-items: start;
+  }
+  .sidebar {
+    background: var(--bg2);
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    position: sticky; top: calc(var(--nav-h) + 20px);
+    max-height: calc(100vh - var(--nav-h) - 40px);
+    overflow-y: auto;
+  }
+  .sidebar h4 { font-size: 11px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: var(--text3); margin-bottom: 12px; margin-top: 20px; }
+  .sidebar h4:first-child { margin-top: 0; }
+  .chapter-btn {
+    width: 100%; text-align: left; padding: 9px 12px; border-radius: 9px;
+    border: none; background: none; cursor: pointer; color: var(--text2);
+    font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 500;
+    transition: all 0.15s; display: flex; align-items: center; gap: 8px;
+  }
+  .chapter-btn:hover { background: var(--bg3); color: var(--text); }
+  .chapter-btn.active { background: var(--accent); color: #fff; }
+  .chapter-btn .ch-num {
+    width: 20px; height: 20px; border-radius: 50%; background: var(--bg3);
+    font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; transition: background 0.15s;
+  }
+  .chapter-btn.active .ch-num { background: rgba(255,255,255,0.2); }
+  .chapter-btn .done-check { margin-left: auto; font-size: 12px; opacity: 0.6; }
+
+  /* chapter content */
+  .chapter-content { display: none; }
+  .chapter-content.active { display: block; }
+  .chapter-header {
+    background: var(--bg2); border: 1.5px solid var(--border);
+    border-radius: 16px; padding: 32px; margin-bottom: 20px;
+  }
+  .chapter-header h2 { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; margin-bottom: 8px; }
+  .chapter-header p { color: var(--text3); font-size: 14px; }
+  .chapter-meta { display: flex; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+  .meta-tag {
+    padding: 5px 12px; border-radius: 8px; font-size: 12px; font-weight: 600;
+    background: var(--bg3); color: var(--text2);
+  }
+
+  /* content blocks */
+  .content-block {
+    background: var(--bg2); border: 1.5px solid var(--border);
+    border-radius: 16px; padding: 28px; margin-bottom: 16px;
+  }
+  .block-title {
+    font-size: 13px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase;
+    margin-bottom: 16px; display: flex; align-items: center; gap: 8px;
+  }
+  .block-title .icon { font-size: 16px; }
+  .block-title.blue { color: var(--accent4); }
+  .block-title.green { color: var(--accent3); }
+  .block-title.orange { color: var(--accent); }
+  .block-title.gold { color: var(--accent2); }
+
+  .note-text { color: var(--text2); line-height: 1.75; font-size: 14.5px; }
+  .note-text p { margin-bottom: 12px; }
+
+  ul.notes-list { list-style: none; padding: 0; }
+  ul.notes-list li {
+    padding: 8px 0 8px 26px; position: relative;
+    color: var(--text2); font-size: 14px; border-bottom: 1px solid var(--border);
+  }
+  ul.notes-list li:last-child { border-bottom: none; }
+  ul.notes-list li::before {
+    content: '▸';
+    position: absolute; left: 0;
+    color: var(--accent); font-size: 12px; top: 10px;
+  }
+
+  .formula-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  .formula-box {
+    background: var(--bg3); border: 1.5px solid var(--border);
+    border-radius: 12px; padding: 16px;
+  }
+  .formula-name { font-size: 12px; color: var(--text3); margin-bottom: 6px; }
+  .formula-eq {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 15px; font-weight: 600; color: var(--accent4);
+  }
+
+  .def-list { display: flex; flex-direction: column; gap: 10px; }
+  .def-item { background: var(--bg3); border-radius: 10px; padding: 14px 16px; }
+  .def-term { font-weight: 700; font-size: 14px; margin-bottom: 4px; color: var(--text); }
+  .def-meaning { font-size: 13px; color: var(--text2); }
+
+  .highlight-box {
+    background: linear-gradient(135deg, rgba(232,80,26,0.08), rgba(245,166,35,0.08));
+    border: 1.5px solid rgba(232,80,26,0.25);
+    border-radius: 12px; padding: 20px;
+    margin-bottom: 16px;
+  }
+  .highlight-box h4 { color: var(--accent); font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+
+  .iq-list { list-style: none; padding: 0; counter-reset: iq; }
+  .iq-list li {
+    counter-increment: iq; padding: 10px 0 10px 36px;
+    position: relative; font-size: 14px; color: var(--text2);
+    border-bottom: 1px solid var(--border);
+  }
+  .iq-list li:last-child { border-bottom: none; }
+  .iq-list li::before {
+    content: 'Q' counter(iq);
+    position: absolute; left: 0; top: 10px;
+    background: var(--accent4); color: #fff;
+    font-size: 10px; font-weight: 700;
+    padding: 2px 6px; border-radius: 5px;
+  }
+
+  /* diagram placeholder */
+  .diagram-box {
+    background: var(--bg3);
+    border: 2px dashed var(--border);
+    border-radius: 12px; padding: 30px;
+    text-align: center; color: var(--text3); font-size: 13px;
+  }
+  .diagram-box svg { display: block; margin: 0 auto 12px; }
+
+  /* quiz */
+  .quiz-box { border: 1.5px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 12px; }
+  .quiz-q { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+  .quiz-options { display: flex; flex-direction: column; gap: 8px; }
+  .quiz-opt {
+    padding: 10px 14px; border-radius: 9px; border: 1.5px solid var(--border);
+    cursor: pointer; font-size: 13px; color: var(--text2);
+    transition: all 0.15s; background: var(--bg3);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .quiz-opt:hover { border-color: var(--accent4); color: var(--text); }
+  .quiz-opt.correct { background: rgba(45,125,79,0.1); border-color: var(--accent3); color: var(--accent3); }
+  .quiz-opt.wrong { background: rgba(232,80,26,0.1); border-color: var(--accent); color: var(--accent); }
+  .quiz-feedback { font-size: 13px; margin-top: 10px; font-weight: 600; }
+
+  /* progress */
+  .progress-bar-wrap { background: var(--bg3); border-radius: 100px; height: 8px; margin-bottom: 8px; }
+  .progress-bar { height: 100%; border-radius: 100px; background: var(--accent3); transition: width 0.4s; }
+  .progress-label { font-size: 12px; color: var(--text3); }
+
+  /* bookmarks */
+  .bookmark-btn {
+    background: none; border: 1.5px solid var(--border);
+    border-radius: 8px; padding: 6px 12px; cursor: pointer;
+    font-size: 13px; color: var(--text3);
+    display: flex; align-items: center; gap: 6px;
+    transition: all 0.2s; font-family: 'DM Sans', sans-serif;
+  }
+  .bookmark-btn:hover, .bookmark-btn.active { border-color: var(--accent2); color: var(--accent2); }
+
+  /* tips */
+  .tip-card {
+    background: var(--bg2); border: 1.5px solid var(--border);
+    border-radius: 14px; padding: 22px;
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .tip-icon { font-size: 28px; flex-shrink: 0; }
+  .tip-card h4 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+  .tip-card p { font-size: 13px; color: var(--text3); }
+  .tips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+
+  /* back button */
+  .back-btn {
+    background: var(--bg2); border: 1.5px solid var(--border);
+    border-radius: 8px; padding: 8px 16px; cursor: pointer;
+    color: var(--text2); font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 500;
+    display: inline-flex; align-items: center; gap: 6px;
+    transition: all 0.2s; margin-bottom: 24px;
+  }
+  .back-btn:hover { background: var(--bg3); color: var(--text); }
+
+  /* search results */
+  .search-results {
+    position: absolute; top: calc(100% + 8px); left: 0; right: 0;
+    background: var(--bg2); border: 1.5px solid var(--border);
+    border-radius: 12px; overflow: hidden; z-index: 200;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.15);
+    display: none;
+  }
+  .search-results.show { display: block; }
+  .search-result-item {
+    padding: 12px 18px; cursor: pointer; display: flex; align-items: center; gap: 12px;
+    border-bottom: 1px solid var(--border); transition: background 0.15s;
+    color: var(--text);
+  }
+  .search-result-item:last-child { border-bottom: none; }
+  .search-result-item:hover { background: var(--bg3); }
+  .sr-icon { font-size: 20px; width: 32px; text-align: center; }
+  .sr-info { flex: 1; }
+  .sr-title { font-size: 14px; font-weight: 600; }
+  .sr-sub { font-size: 12px; color: var(--text3); }
+
+  /* footer */
+  footer {
+    background: #100e0a;
+    color: rgba(255,255,255,0.6);
+    padding: 50px 24px 30px;
+    margin-top: 40px;
+  }
+  .footer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 30px; max-width: 1180px; margin: 0 auto 40px; }
+  .footer-brand h3 { font-family: 'Playfair Display', serif; font-size: 20px; color: #fff; margin-bottom: 10px; }
+  .footer-brand h3 span { color: var(--accent); }
+  .footer-brand p { font-size: 13px; line-height: 1.7; }
+  .footer-col h4 { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.9); margin-bottom: 14px; font-weight: 600; }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 8px; }
+  .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 13px; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--accent2); }
+  .social-links { display: flex; gap: 10px; margin-top: 16px; }
+  .social-btn {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; cursor: pointer; transition: all 0.2s; color: #fff; text-decoration: none;
+  }
+  .social-btn:hover { background: var(--accent); border-color: var(--accent); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 24px; text-align: center; font-size: 12px; max-width: 1180px; margin: 0 auto; }
+
+  /* mobile nav */
+  .mobile-nav { display: none; background: var(--bg2); border-top: 1px solid var(--border); padding: 16px; }
+  .mobile-nav.open { display: block; }
+  .mobile-nav a { display: block; padding: 10px; font-size: 15px; color: var(--text2); text-decoration: none; border-radius: 8px; }
+  .mobile-nav a:hover { background: var(--bg3); color: var(--accent); }
+
+  /* animations */
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  .animate-in { animation: fadeIn 0.4s ease forwards; }
+
+  /* scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 10px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .study-layout { grid-template-columns: 1fr; }
+    .sidebar { position: static; max-height: none; }
+  }
+  @media (max-width: 600px) {
+    .subjects-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero { padding: 70px 16px 60px; }
+    section { padding: 50px 16px; }
+    .formula-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#" onclick="showHome()">ICSE<span>Hub</span></a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showHome()">Home</a></li>
+    <li><a href="#subjects">Subjects</a></li>
+    <li><a href="#tips">Study Tips</a></li>
+    <li><a href="#quiz-section">Quiz</a></li>
+    <li><a href="#footer">About</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-btn" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+    <button class="btn-primary" onclick="showHome()">📚 Dashboard</button>
+    <button class="hamburger" onclick="toggleMobileNav()">☰</button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#" onclick="showHome();toggleMobileNav()">🏠 Home</a>
+  <a href="#subjects" onclick="toggleMobileNav()">📖 Subjects</a>
+  <a href="#tips" onclick="toggleMobileNav()">💡 Study Tips</a>
+  <a href="#quiz-section" onclick="toggleMobileNav()">🎯 Quiz</a>
+</div>
+
+<main id="mainContent">
+
+  <!-- HOME -->
+  <div id="homePage">
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-badge">✨ ICSE Class 10 — 2025–26</div>
+      <h1>Complete Notes for<br><em>Smart Revision</em></h1>
+      <p>All subjects · All chapters · Short notes, formulas, definitions and quick revision — in one place.</p>
+      <div class="search-wrap" style="position:relative">
+        <input type="text" id="heroSearch" placeholder="Search chapters, topics, formulas..." oninput="handleSearch(this.value)" autocomplete="off">
+        <button onclick="performSearch()">🔍</button>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">10</div><div class="stat-label">Subjects</div></div>
+        <div class="stat"><div class="stat-num">80+</div><div class="stat-label">Chapters</div></div>
+        <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Key Points</div></div>
+        <div class="stat"><div class="stat-num">200+</div><div class="stat-label">Formulas</div></div>
+      </div>
+    </div>
+
+    <!-- SUBJECTS -->
+    <section id="subjects">
+      <div class="container">
+        <h2 class="section-title">Choose Your Subject</h2>
+        <p class="section-sub">Tap a subject to explore chapters, notes, and quick revision material.</p>
+        <div class="subjects-grid" id="subjectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- STUDY TIPS -->
+    <section id="tips" style="background: var(--bg3)">
+      <div class="container">
+        <h2 class="section-title">💡 Daily Study Tips</h2>
+        <p class="section-sub">Science-backed techniques for effective learning and retention.</p>
+        <div class="tips-grid">
+          <div class="tip-card"><div class="tip-icon">🍅</div><div><h4>Pomodoro Technique</h4><p>Study 25 minutes, rest 5. After 4 cycles take a longer 20-min break. Keeps your brain sharp.</p></div></div>
+          <div class="tip-card"><div class="tip-icon">🔁</div><div><h4>Spaced Repetition</h4><p>Revise a topic after 1 day, 3 days, 1 week, 2 weeks. Long-term memory is built through spacing.</p></div></div>
+          <div class="tip-card"><div class="tip-icon">✍️</div><div><h4>Active Recall</h4><p>Close the book, write what you remember. This is 3× more effective than re-reading notes.</p></div></div>
+          <div class="tip-card"><div class="tip-icon">🗺️</div><div><h4>Mind Mapping</h4><p>Connect ideas visually. Draw a central topic and branch out related concepts for deep learning.</p></div></div>
+          <div class="tip-card"><div class="tip-icon">😴</div><div><h4>Sleep to Retain</h4><p>Your brain consolidates memory during sleep. Study before bed, then sleep 7–8 hours for best results.</p></div></div>
+          <div class="tip-card"><div class="tip-icon">📅</div><div><h4>Plan Your Week</h4><p>Allocate specific subjects to specific days. Avoid cramming — consistent daily study beats last-minute revision.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ TEASER -->
+    <section id="quiz-section">
+      <div class="container">
+        <h2 class="section-title">🎯 Quick Quiz</h2>
+        <p class="section-sub">Test your knowledge with instant-feedback MCQs.</p>
+        <div id="quizContainer"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- SUBJECT PAGE -->
+  <div id="subjectPage" class="content-area" style="padding: 30px 24px;">
+    <div class="container">
+      <button class="back-btn" onclick="showHome()">← Back to Subjects</button>
+      <div class="study-layout">
+        <aside class="sidebar" id="sidebarContent"></aside>
+        <div id="chapterArea"></div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>ICSE<span>Hub</span></h3>
+      <p>Your one-stop platform for ICSE Class 10 study material. Notes, formulas, quizzes and more — free forever.</p>
+      <div class="social-links">
+        <a class="social-btn" href="#">📘</a>
+        <a class="social-btn" href="#">🐦</a>
+        <a class="social-btn" href="#">📸</a>
+        <a class="social-btn" href="#">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Subjects</h4>
+      <ul class="footer-links">
+        <li><a href="#">Mathematics</a></li>
+        <li><a href="#">Physics</a></li>
+        <li><a href="#">Chemistry</a></li>
+        <li><a href="#">Biology</a></li>
+        <li><a href="#">History & Civics</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More Subjects</h4>
+      <ul class="footer-links">
+        <li><a href="#">Geography</a></li>
+        <li><a href="#">English Literature</a></li>
+        <li><a href="#">English Language</a></li>
+        <li><a href="#">Computer Applications</a></li>
+        <li><a href="#">Hindi</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <ul class="footer-links">
+        <li><a href="#">Study Tips</a></li>
+        <li><a href="#">Quick Quiz</a></li>
+        <li><a href="#">Formula Sheets</a></li>
+        <li><a href="#">Previous Papers</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 ICSE Class 10 Study Hub. Made with ❤️ for ICSE students. All content is for educational purposes.</p>
+  </div>
+</footer>
+
+<script>
+// ══════════════════════════════════════════════
+//  DATA
+// ══════════════════════════════════════════════
+const subjects = [
+  { id:'maths',    name:'Mathematics',           icon:'📐', color:'#2563eb', chapters:['Real Numbers','Polynomials','Linear Equations','Quadratic Equations','Arithmetic Progressions','Triangles','Coordinate Geometry','Trigonometry','Circles','Areas Related to Circles','Surface Areas & Volumes','Statistics','Probability'] },
+  { id:'physics',  name:'Physics',               icon:'⚡', color:'#7c3aed', chapters:['Force & Motion','Work, Energy & Power','Light – Refraction','Light – Mirrors','Sound','Electricity','Magnetic Effects','Machines','Calorimetry','Modern Physics'] },
+  { id:'chem',     name:'Chemistry',             icon:'🧪', color:'#059669', chapters:['Periodic Table','Chemical Bonding','Acids, Bases & Salts','Analytical Chemistry','Mole Concept','Electrolysis','Metallurgy','Organic Chemistry','Atmosphere & Water Treatment'] },
+  { id:'bio',      name:'Biology',               icon:'🧬', color:'#dc2626', chapters:['Cell Biology','Genetics & Variation','Absorption by Roots','Transpiration','Photosynthesis','Respiration','Excretion','Nervous System','Endocrine System','Reproduction','Population & Environment'] },
+  { id:'english',  name:'English Literature',    icon:'📖', color:'#d97706', chapters:['The Merchant of Venice','A Collection of Poems','Short Stories','Drama Analysis','Comprehension Skills'] },
+  { id:'englang',  name:'English Language',      icon:'✍️', color:'#0891b2', chapters:['Composition – Essay','Composition – Letter','Comprehension Unseen','Notice & Report Writing','Summary Writing','Grammar Revision'] },
+  { id:'history',  name:'History & Civics',      icon:'🏛️', color:'#78350f', chapters:['The Rise of Nationalism','First World War','Rise of Dictatorships','World War II','United Nations','Indian Constitution','Parliament','Judiciary','Local Self-Govt'] },
+  { id:'geo',      name:'Geography',             icon:'🌍', color:'#065f46', chapters:['Location & Size of India','Drainage System','Climate of India','Natural Vegetation','Soils','Agriculture','Minerals & Energy','Manufacturing Industries','Transport & Communication'] },
+  { id:'comp',     name:'Computer Applications', icon:'💻', color:'#1d4ed8', chapters:['Number Systems','Boolean Algebra','Networking Concepts','HTML & Web Tech','Introduction to Java','OOP Concepts','Arrays','Strings & Functions'] },
+  { id:'hindi',    name:'Hindi',                 icon:'🇮🇳', color:'#b91c1c', chapters:['Gadya – Prose','Padya – Poetry','Vyakaran – Grammar','Nibandh – Essay','Patra – Letter Writing','Apathit Gadyansh'] }
+];
+
+// ── Full notes data for selected chapters ──
+const notes = {
+  maths: {
+    'Real Numbers': {
+      intro: 'Real numbers include all rational and irrational numbers. They form the backbone of ICSE Class 10 Mathematics and Euclid\'s Division Lemma is a key tool.',
+      keyPoints: [
+        'Euclid\'s Division Lemma: For positive integers a and b, there exist unique q and r such that a = bq + r (0 ≤ r < b)',
+        'HCF (Highest Common Factor) can be found using Euclid\'s algorithm',
+        'LCM × HCF = Product of the two numbers (for any two positive integers)',
+        'A rational number has either a terminating or a non-terminating repeating decimal expansion',
+        'An irrational number has a non-terminating non-repeating decimal expansion',
+        '√2, √3, √5, π are examples of irrational numbers',
+        'The sum of a rational and an irrational number is irrational'
+      ],
+      formulas: [
+        { name: 'Euclid\'s Lemma', eq: 'a = bq + r' },
+        { name: 'HCF × LCM', eq: 'HCF × LCM = a × b' },
+        { name: 'Prime factorisation', eq: 'a = p₁ × p₂ × ... × pₙ' }
+      ],
+      definitions: [
+        { term: 'Real Number', meaning: 'Any number that can be placed on a number line; includes rationals and irrationals.' },
+        { term: 'Rational Number', meaning: 'A number expressible as p/q where p, q are integers and q ≠ 0.' },
+        { term: 'Irrational Number', meaning: 'A number that cannot be expressed as p/q; its decimal is non-terminating & non-repeating.' },
+        { term: 'HCF', meaning: 'Highest Common Factor — the largest factor common to two or more numbers.' },
+        { term: 'LCM', meaning: 'Lowest Common Multiple — the smallest positive number divisible by each of the numbers.' }
+      ],
+      important: 'Euclid\'s Division Algorithm is used to find HCF. Start with the larger number and apply a = bq + r repeatedly until remainder = 0.',
+      iqQuestions: [
+        'Prove that √2 is irrational.',
+        'Find HCF and LCM of 96 and 404 using prime factorisation.',
+        'Show that 3 + 2√5 is irrational.',
+        'Explain why the product of two irrational numbers is not always irrational.'
+      ]
+    },
+    'Quadratic Equations': {
+      intro: 'A quadratic equation is of the form ax² + bx + c = 0 (a ≠ 0). It has at most two roots that can be found by factorisation, completing the square, or the quadratic formula.',
+      keyPoints: [
+        'General form: ax² + bx + c = 0, where a ≠ 0',
+        'Discriminant D = b² – 4ac determines the nature of roots',
+        'If D > 0: two distinct real roots',
+        'If D = 0: two equal real roots (repeated root)',
+        'If D < 0: no real roots (imaginary roots)',
+        'Sum of roots α + β = –b/a',
+        'Product of roots αβ = c/a'
+      ],
+      formulas: [
+        { name: 'Quadratic Formula', eq: 'x = (–b ± √D) / 2a' },
+        { name: 'Discriminant', eq: 'D = b² – 4ac' },
+        { name: 'Sum of roots', eq: 'α + β = –b/a' },
+        { name: 'Product of roots', eq: 'α·β = c/a' }
+      ],
+      definitions: [
+        { term: 'Quadratic Equation', meaning: 'A polynomial equation of degree 2 in the form ax² + bx + c = 0.' },
+        { term: 'Discriminant', meaning: 'The expression b² – 4ac that determines the nature of roots.' },
+        { term: 'Root / Zero', meaning: 'A value of x that satisfies the equation ax² + bx + c = 0.' }
+      ],
+      important: 'Always check the discriminant first to know the nature of roots before solving. For ICSE, factorisation and the formula method are both essential.',
+      iqQuestions: [
+        'Find the roots of 2x² – 5x + 3 = 0.',
+        'For what value of k does kx² – 6x + 1 = 0 have equal roots?',
+        'Represent the following situation as a quadratic equation and solve it.',
+        'Find the discriminant of x² – 4x + 4 = 0 and state the nature of roots.'
+      ]
+    }
+  },
+  physics: {
+    'Force & Motion': {
+      intro: 'Force is any interaction that, when unopposed, will change the motion of an object. Newton\'s three laws of motion are the foundation of classical mechanics in ICSE Physics.',
+      keyPoints: [
+        'Newton\'s First Law (Law of Inertia): A body continues in its state of rest or uniform motion unless acted upon by a net external force',
+        'Newton\'s Second Law: F = ma (Force = mass × acceleration)',
+        'Newton\'s Third Law: Every action has an equal and opposite reaction',
+        'Momentum p = mv (kg·m/s)',
+        'Impulse = Force × Time = Change in Momentum',
+        'Friction is a contact force that opposes relative motion',
+        'Centripetal force acts towards the centre in circular motion'
+      ],
+      formulas: [
+        { name: 'Newton\'s 2nd Law', eq: 'F = m × a' },
+        { name: 'Momentum', eq: 'p = m × v' },
+        { name: 'Impulse', eq: 'J = F × t = Δp' },
+        { name: 'Weight', eq: 'W = m × g' },
+        { name: 'Centripetal Force', eq: 'Fc = mv²/r' }
+      ],
+      definitions: [
+        { term: 'Force', meaning: 'A push or pull on an object that can change its state of rest or motion. SI unit: Newton (N).' },
+        { term: 'Inertia', meaning: 'The tendency of an object to resist change in its state of motion.' },
+        { term: 'Momentum', meaning: 'The product of mass and velocity of an object (p = mv). SI unit: kg·m/s.' },
+        { term: 'Friction', meaning: 'A force that opposes the relative motion between surfaces in contact.' }
+      ],
+      important: 'Newton\'s laws are interlinked. The 2nd law gives magnitude of effect; the 3rd law explains action-reaction pairs on different bodies.',
+      iqQuestions: [
+        'State and explain Newton\'s first law of motion with an example.',
+        'A body of mass 5 kg is acted upon by a force of 20 N. Calculate the acceleration produced.',
+        'Distinguish between static friction and kinetic friction.',
+        'What is the SI unit of force? Define it.'
+      ]
+    },
+    'Light – Refraction': {
+      intro: 'Refraction is the bending of light as it passes from one medium to another due to a change in speed. Lenses work on the principle of refraction.',
+      keyPoints: [
+        'Light bends towards the normal when entering a denser medium',
+        'Snell\'s Law: n₁ sin θ₁ = n₂ sin θ₂',
+        'Refractive index n = speed of light in vacuum / speed in medium',
+        'A convex (converging) lens is thicker at the centre',
+        'A concave (diverging) lens is thinner at the centre',
+        'Lens formula: 1/v – 1/u = 1/f',
+        'Power of a lens P = 1/f (in dioptres when f in metres)'
+      ],
+      formulas: [
+        { name: 'Snell\'s Law', eq: 'n₁ sinθ₁ = n₂ sinθ₂' },
+        { name: 'Refractive Index', eq: 'n = c / v' },
+        { name: 'Lens Formula', eq: '1/v − 1/u = 1/f' },
+        { name: 'Magnification', eq: 'm = v/u = h′/h' },
+        { name: 'Power of Lens', eq: 'P = 1/f (dioptre)' }
+      ],
+      definitions: [
+        { term: 'Refraction', meaning: 'Bending of light when it passes from one medium to another of different optical density.' },
+        { term: 'Refractive Index', meaning: 'Ratio of speed of light in vacuum to its speed in the given medium.' },
+        { term: 'Focal Length', meaning: 'Distance from the optical centre to the principal focus of a lens.' },
+        { term: 'Power of Lens', meaning: 'Reciprocal of focal length in metres; measured in dioptres (D).' }
+      ],
+      important: 'Use sign convention consistently: distances measured against incident ray are negative; with incident ray are positive. Real image → v positive for lens.',
+      iqQuestions: [
+        'State Snell\'s law of refraction.',
+        'An object is placed 30 cm from a convex lens of focal length 15 cm. Find the image position.',
+        'Differentiate between a convex lens and a concave lens.',
+        'What is total internal reflection? Give one practical application.'
+      ]
+    }
+  },
+  chem: {
+    'Periodic Table': {
+      intro: 'The modern periodic table arranges 118 elements in order of increasing atomic number. Periods are horizontal rows; groups are vertical columns sharing similar properties.',
+      keyPoints: [
+        'Periodic Law: Properties of elements are a periodic function of their atomic numbers',
+        'There are 7 periods and 18 groups in the modern periodic table',
+        'Elements in the same group have the same number of valence electrons',
+        'Atomic radius decreases across a period (left to right) and increases down a group',
+        'Ionisation enthalpy generally increases across a period and decreases down a group',
+        'Electronegativity increases across a period and decreases down a group',
+        'Metallic character decreases across a period and increases down a group'
+      ],
+      formulas: [
+        { name: 'Period number', eq: 'Highest energy level occupied' },
+        { name: 'Group number (s/p)', eq: '= Valence electrons' },
+        { name: 'Valence electrons', eq: 'Outermost shell electrons' }
+      ],
+      definitions: [
+        { term: 'Period', meaning: 'A horizontal row in the periodic table; elements have the same number of electron shells.' },
+        { term: 'Group', meaning: 'A vertical column in the periodic table; elements share the same number of valence electrons.' },
+        { term: 'Electronegativity', meaning: 'Tendency of an atom to attract a shared pair of electrons towards itself.' },
+        { term: 'Ionisation Enthalpy', meaning: 'Energy required to remove the outermost electron from a gaseous atom.' }
+      ],
+      important: 'Dobereiner\'s triads → Newlands Octaves → Mendeleev\'s table → Modern periodic table. Know the positions of alkali metals, halogens, noble gases.',
+      iqQuestions: [
+        'State the Modern Periodic Law.',
+        'Why does atomic radius decrease across a period?',
+        'Name the element in period 3 with highest electronegativity.',
+        'Give two differences between Mendeleev\'s and the Modern Periodic Table.'
+      ]
+    },
+    'Acids, Bases & Salts': {
+      intro: 'Acids are proton donors; bases are proton acceptors. Together with salts, they form the foundation of ionic chemistry and real-world chemical applications.',
+      keyPoints: [
+        'Arrhenius acid produces H⁺ ions in water; base produces OH⁻ ions',
+        'pH scale: 0–14; pH < 7 acidic, pH = 7 neutral, pH > 7 basic',
+        'Strong acids: HCl, H₂SO₄, HNO₃; Strong bases: NaOH, KOH',
+        'Indicators: Litmus (red in acid, blue in base), Phenolphthalein (colourless → pink in base)',
+        'Neutralisation: Acid + Base → Salt + Water',
+        'Salts of strong acid + strong base are neutral (pH 7)',
+        'Buffer solutions resist change in pH'
+      ],
+      formulas: [
+        { name: 'Neutralisation', eq: 'Acid + Base → Salt + H₂O' },
+        { name: 'pH definition', eq: 'pH = –log[H⁺]' },
+        { name: 'Water ionisation', eq: 'H₂O ⇌ H⁺ + OH⁻' }
+      ],
+      definitions: [
+        { term: 'Acid', meaning: 'A substance that donates H⁺ (proton) ions in aqueous solution.' },
+        { term: 'Base', meaning: 'A substance that accepts H⁺ ions or donates OH⁻ ions in aqueous solution.' },
+        { term: 'Neutralisation', meaning: 'Reaction between an acid and a base to form salt and water.' },
+        { term: 'pH', meaning: 'A measure of the hydrogen ion concentration; ranges from 0 (most acidic) to 14 (most basic).' }
+      ],
+      important: 'Know the salt hydrolysis concept: acid salt, basic salt, normal salt. Baking soda (NaHCO₃) is basic; washing soda (Na₂CO₃) is basic salt.',
+      iqQuestions: [
+        'Distinguish between a strong acid and a weak acid with examples.',
+        'Why does pH of rain water decrease during lightning?',
+        'Describe the neutralisation reaction between HCl and NaOH.',
+        'What is the action of litmus on an acid and a base?'
+      ]
+    }
+  },
+  bio: {
+    'Photosynthesis': {
+      intro: 'Photosynthesis is the process by which green plants use sunlight, CO₂ and water to produce glucose and oxygen. It occurs in the chloroplasts.',
+      keyPoints: [
+        '6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in presence of sunlight & chlorophyll)',
+        'Two stages: Light reactions (in thylakoid) and Dark reactions / Calvin cycle (in stroma)',
+        'Light reactions produce ATP and NADPH; dark reactions produce glucose',
+        'Chlorophyll absorbs mainly red and blue-violet light; reflects green',
+        'Factors affecting rate: light intensity, CO₂ concentration, temperature, water availability',
+        'Compensation point: rate of photosynthesis = rate of respiration',
+        'Stomata (guard cells) control CO₂ entry and O₂ exit'
+      ],
+      formulas: [
+        { name: 'Photosynthesis', eq: '6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂' },
+        { name: 'ATP synthesis', eq: 'ADP + Pᵢ + Energy → ATP' }
+      ],
+      definitions: [
+        { term: 'Photosynthesis', meaning: 'Process by which chlorophyll-containing plants synthesise organic food from CO₂ and H₂O using light energy.' },
+        { term: 'Chlorophyll', meaning: 'Green pigment in chloroplasts that absorbs light energy for photosynthesis.' },
+        { term: 'Stomata', meaning: 'Tiny pores on leaves through which gaseous exchange occurs.' },
+        { term: 'Compensation Point', meaning: 'Light intensity at which rate of photosynthesis exactly equals rate of respiration.' }
+      ],
+      important: 'Photosynthesis is an anabolic (building) and endothermic (energy-absorbing) process. Respiration is the reverse — catabolic and exothermic.',
+      iqQuestions: [
+        'Write the overall chemical equation for photosynthesis.',
+        'Name the two stages of photosynthesis and state where each occurs.',
+        'What are the factors that affect the rate of photosynthesis?',
+        'Differentiate between photosynthesis and respiration.'
+      ]
+    }
+  },
+  history: {
+    'First World War': {
+      intro: 'The First World War (1914–1918) was a global conflict centred in Europe, triggered by the assassination of Archduke Franz Ferdinand. It reshaped the world politically and socially.',
+      keyPoints: [
+        'Immediate cause: Assassination of Archduke Franz Ferdinand on 28 June 1914',
+        'MAIN causes: Militarism, Alliance system, Imperialism, Nationalism',
+        'Allied Powers: Britain, France, Russia (later USA); Central Powers: Germany, Austria-Hungary, Ottoman Empire',
+        'Trench warfare was the dominant military strategy on the Western Front',
+        'USA entered in 1917 after Zimmermann telegram and unrestricted submarine warfare',
+        'Ended with Armistice on 11 November 1918',
+        'Treaty of Versailles (1919) blamed Germany — "War Guilt Clause"'
+      ],
+      formulas: [],
+      definitions: [
+        { term: 'Militarism', meaning: 'The belief that a country should maintain a strong military and use it aggressively to defend national interests.' },
+        { term: 'Alliance System', meaning: 'Networks of agreements between nations promising mutual defence — Triple Entente and Triple Alliance.' },
+        { term: 'Trench Warfare', meaning: 'Military strategy involving long ditches (trenches) dug into the ground for protection during battle.' },
+        { term: 'Armistice', meaning: 'An agreement to stop fighting; the WWI armistice was signed on 11 November 1918.' }
+      ],
+      important: 'WWI led to: collapse of 4 empires (Ottoman, Russian, Austro-Hungarian, German), birth of League of Nations, and seeds of WWII via harsh Treaty of Versailles.',
+      iqQuestions: [
+        'State the immediate cause of the First World War.',
+        'What is meant by the Alliance System? How did it contribute to WWI?',
+        'Describe the significance of the Treaty of Versailles.',
+        'Explain the role of USA in the First World War.'
+      ]
+    }
+  },
+  comp: {
+    'Number Systems': {
+      intro: 'Computers use binary (base-2) number system internally. Understanding binary, octal, decimal and hexadecimal conversions is essential for ICSE Computer Applications.',
+      keyPoints: [
+        'Decimal (base-10): digits 0–9; used by humans',
+        'Binary (base-2): digits 0 and 1; used by computers',
+        'Octal (base-8): digits 0–7',
+        'Hexadecimal (base-16): digits 0–9 and A–F (A=10, B=11 ... F=15)',
+        'To convert decimal to binary: repeatedly divide by 2 and read remainders bottom-up',
+        'Binary addition: 0+0=0, 0+1=1, 1+1=10 (write 0 carry 1)',
+        '1 Byte = 8 bits; 1 KB = 1024 Bytes; 1 MB = 1024 KB'
+      ],
+      formulas: [
+        { name: 'Decimal → Binary', eq: 'Divide by 2, read remainders ↑' },
+        { name: '1 Byte', eq: '= 8 bits' },
+        { name: '1 Kilobyte', eq: '= 1024 Bytes' },
+        { name: 'Hex digit A–F', eq: 'A=10, B=11, C=12, D=13, E=14, F=15' }
+      ],
+      definitions: [
+        { term: 'Bit', meaning: 'Smallest unit of data in a computer; can be 0 or 1.' },
+        { term: 'Byte', meaning: 'A group of 8 bits; can represent 256 different values.' },
+        { term: 'Binary System', meaning: 'A base-2 number system using only digits 0 and 1.' },
+        { term: 'Hexadecimal', meaning: 'A base-16 number system using digits 0–9 and letters A–F.' }
+      ],
+      important: 'Conversions to memorise: 10 = 1010₂, 15 = 1111₂ = F₁₆, 255 = 11111111₂ = FF₁₆. Practice at least 5 conversion problems daily.',
+      iqQuestions: [
+        'Convert (125)₁₀ to binary.',
+        'Add the binary numbers 1011 and 1101.',
+        'Convert (A3F)₁₆ to decimal.',
+        'What is the difference between a bit and a byte?'
+      ]
+    }
+  }
+};
+
+// ── Quick Quiz bank ──
+const quizBank = [
+  { q:'What is the discriminant of x² – 4x + 4 = 0?', opts:['0','4','8','–4'], ans:0, subject:'Maths' },
+  { q:'Which law states F = ma?', opts:['Newton\'s 1st Law','Newton\'s 2nd Law','Newton\'s 3rd Law','Hooke\'s Law'], ans:1, subject:'Physics' },
+  { q:'pH of pure water at 25°C is:', opts:['0','7','14','10'], ans:1, subject:'Chemistry' },
+  { q:'Photosynthesis produces which gas?', opts:['CO₂','N₂','O₂','H₂S'], ans:2, subject:'Biology' },
+  { q:'1 Byte is equal to:', opts:['4 bits','8 bits','16 bits','1024 bits'], ans:1, subject:'Computer' },
+  { q:'Treaty of Versailles was signed in:', opts:['1914','1918','1919','1921'], ans:2, subject:'History' }
+];
+
+// ══════════════════════════════════════════════
+//  STATE
+// ══════════════════════════════════════════════
+let currentSubject = null;
+let currentChapter = null;
+let bookmarks = JSON.parse(localStorage.getItem('icse_bookmarks') || '{}');
+let progress   = JSON.parse(localStorage.getItem('icse_progress')  || '{}');
+
+// ══════════════════════════════════════════════
+//  INIT
+// ══════════════════════════════════════════════
+window.onload = () => {
+  renderSubjectCards();
+  renderQuiz();
+};
+
+function renderSubjectCards() {
+  const grid = document.getElementById('subjectsGrid');
+  grid.innerHTML = subjects.map(s => `
+    <div class="subject-card animate-in" style="--card-color:${s.color}" onclick="openSubject('${s.id}')">
+      <span class="subject-icon">${s.icon}</span>
+      <h3>${s.name}</h3>
+      <p>${s.chapters.length} chapters</p>
+      <span class="subject-tag" style="background:${s.color}22;color:${s.color}">
+        ${getProgress(s.id)}% done
+      </span>
+    </div>
+  `).join('');
+}
+
+function getProgress(sid) {
+  const sub = subjects.find(s=>s.id===sid);
+  if(!sub) return 0;
+  const done = sub.chapters.filter(ch => progress[sid+':'+ch]).length;
+  return Math.round((done/sub.chapters.length)*100);
+}
+
+// ══════════════════════════════════════════════
+//  SUBJECT & CHAPTER
+// ══════════════════════════════════════════════
+function openSubject(sid) {
+  currentSubject = sid;
+  const sub = subjects.find(s=>s.id===sid);
+  const subNotes = notes[sid] || {};
+
+  // Build sidebar
+  const sidebar = document.getElementById('sidebarContent');
+  sidebar.innerHTML = `
+    <div style="font-family:'Playfair Display',serif;font-size:20px;font-weight:700;margin-bottom:4px;color:var(--text)">${sub.icon} ${sub.name}</div>
+    <div style="font-size:12px;color:var(--text3);margin-bottom:20px">${sub.chapters.length} chapters</div>
+    <div class="progress-bar-wrap"><div class="progress-bar" style="width:${getProgress(sid)}%"></div></div>
+    <div class="progress-label" style="margin-bottom:16px">${getProgress(sid)}% completed</div>
+    <h4>Chapters</h4>
+    ${sub.chapters.map((ch, i) => `
+      <button class="chapter-btn ${ch===currentChapter?'active':''}" onclick="openChapter('${sid}','${escStr(ch)}')" id="chbtn-${sid}-${i}">
+        <span class="ch-num">${i+1}</span>
+        <span>${ch}</span>
+        ${progress[sid+':'+ch] ? '<span class="done-check">✓</span>' : ''}
+      </button>
+    `).join('')}
+  `;
+
+  // Show first chapter or blank
+  const firstCh = sub.chapters[0];
+  openChapter(sid, firstCh);
+
+  document.getElementById('homePage').style.display = 'none';
+  document.getElementById('subjectPage').style.display = 'block';
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function escStr(s) { return s.replace(/'/g,"\\'"); }
+
+function openChapter(sid, chapter) {
+  currentChapter = chapter;
+  const sub = subjects.find(s=>s.id===sid);
+  const chNotes = (notes[sid]||{})[chapter];
+  const bkey = sid+':'+chapter;
+  const isBookmarked = bookmarks[bkey];
+
+  // Update sidebar active
+  sub.chapters.forEach((ch, i) => {
+    const btn = document.getElementById(`chbtn-${sid}-${i}`);
+    if(btn) btn.className = `chapter-btn ${ch===chapter?'active':''}`;
+  });
+
+  const area = document.getElementById('chapterArea');
+
+  if(chNotes) {
+    area.innerHTML = `
+      <div class="animate-in">
+        <div class="chapter-header">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap">
+            <div>
+              <h2>${chapter}</h2>
+              <p>${chNotes.intro}</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-shrink:0">
+              <button class="bookmark-btn ${isBookmarked?'active':''}" onclick="toggleBookmark('${sid}','${escStr(chapter)}')" id="bmbtn">
+                ${isBookmarked ? '🔖 Saved' : '🔖 Save'}
+              </button>
+              <button class="bookmark-btn" onclick="markDone('${sid}','${escStr(chapter)}')" style="color:var(--accent3);border-color:var(--accent3)">
+                ${progress[bkey] ? '✓ Done' : '◯ Mark Done'}
+              </button>
+            </div>
+          </div>
+          <div class="chapter-meta">
+            <span class="meta-tag">${sub.name}</span>
+            <span class="meta-tag">Class 10 ICSE</span>
+            ${progress[bkey] ? '<span class="meta-tag" style="background:rgba(45,125,79,0.1);color:var(--accent3)">✓ Completed</span>' : ''}
+          </div>
+        </div>
+
+        <!-- Key Points -->
+        <div class="content-block">
+          <div class="block-title blue"><span class="icon">📌</span> Key Points</div>
+          <ul class="notes-list">
+            ${chNotes.keyPoints.map(p=>`<li>${p}</li>`).join('')}
+          </ul>
+        </div>
+
+        ${chNotes.formulas && chNotes.formulas.length ? `
+        <!-- Formulas -->
+        <div class="content-block">
+          <div class="block-title green"><span class="icon">📐</span> Important Formulas</div>
+          <div class="formula-grid">
+            ${chNotes.formulas.map(f=>`
+              <div class="formula-box">
+                <div class="formula-name">${f.name}</div>
+                <div class="formula-eq">${f.eq}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>` : ''}
+
+        <!-- Definitions -->
+        <div class="content-block">
+          <div class="block-title orange"><span class="icon">📘</span> Key Definitions</div>
+          <div class="def-list">
+            ${chNotes.definitions.map(d=>`
+              <div class="def-item">
+                <div class="def-term">${d.term}</div>
+                <div class="def-meaning">${d.meaning}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- Most Important -->
+        <div class="highlight-box">
+          <h4>⭐ Most Important — ICSE Exam Focus</h4>
+          <p style="font-size:14px;color:var(--text2)">${chNotes.important}</p>
+        </div>
+
+        <!-- ICSE Questions -->
+        <div class="content-block">
+          <div class="block-title gold"><span class="icon">🎯</span> Frequently Asked ICSE Questions</div>
+          <ol class="iq-list">
+            ${chNotes.iqQuestions.map(q=>`<li>${q}</li>`).join('')}
+          </ol>
+        </div>
+
+        <!-- Quick Revision -->
+        <div class="content-block" style="border-color:var(--accent);background:linear-gradient(135deg,rgba(232,80,26,0.04),rgba(245,166,35,0.04))">
+          <div class="block-title orange"><span class="icon">⚡</span> Quick Revision Box</div>
+          <ul class="notes-list">
+            ${chNotes.keyPoints.slice(0,4).map(p=>`<li>${p}</li>`).join('')}
+          </ul>
+          ${chNotes.formulas && chNotes.formulas.length ? `
+          <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--border)">
+            <div style="font-size:12px;font-weight:700;color:var(--text3);margin-bottom:10px;letter-spacing:0.8px">KEY FORMULAS AT A GLANCE</div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              ${chNotes.formulas.map(f=>`<code style="background:var(--bg3);padding:4px 10px;border-radius:6px;font-size:13px;font-family:'JetBrains Mono',monospace;color:var(--accent4)">${f.eq}</code>`).join('')}
+            </div>
+          </div>` : ''}
+        </div>
+
+        <!-- Download Note -->
+        <div style="text-align:center;margin-top:24px">
+          <button class="btn-primary" onclick="downloadNotes('${escStr(chapter)}')" style="font-size:14px;padding:12px 24px">
+            ⬇️ Download These Notes as PDF
+          </button>
+        </div>
+      </div>
+    `;
+  } else {
+    area.innerHTML = `
+      <div class="animate-in">
+        <div class="chapter-header">
+          <h2>${chapter}</h2>
+          <p>Comprehensive notes for this chapter covering all ICSE exam requirements.</p>
+          <div class="chapter-meta">
+            <span class="meta-tag">${sub.name}</span>
+            <span class="meta-tag">Class 10 ICSE</span>
+          </div>
+        </div>
+        <div class="content-block">
+          <div class="block-title blue"><span class="icon">📌</span> Chapter Overview</div>
+          <div class="note-text">
+            <p>Detailed notes for <strong>${chapter}</strong> are being prepared by our expert educators. This chapter is an essential part of the ICSE Class 10 ${sub.name} syllabus.</p>
+            <p>In the meantime, focus on:</p>
+          </div>
+          <ul class="notes-list">
+            <li>Reading your NCERT / ICSE textbook carefully</li>
+            <li>Noting all bold terms as definitions</li>
+            <li>Solving all in-text and exercise questions</li>
+            <li>Referring to previous year ICSE papers for this chapter</li>
+            <li>Making your own mind map of the chapter structure</li>
+          </ul>
+        </div>
+        <div class="highlight-box">
+          <h4>🚧 Full Notes Coming Soon</h4>
+          <p style="font-size:14px;color:var(--text2)">We're adding detailed notes, formulas, and diagrams for every chapter. Bookmark this page to get notified!</p>
+        </div>
+        <div style="text-align:center;margin-top:16px">
+          <button class="bookmark-btn" onclick="toggleBookmark('${sid}','${escStr(chapter)}')" style="display:inline-flex">
+            🔖 Bookmark this chapter
+          </button>
+        </div>
+      </div>
+    `;
+  }
+}
+
+// ══════════════════════════════════════════════
+//  BOOKMARKS & PROGRESS
+// ══════════════════════════════════════════════
+function toggleBookmark(sid, ch) {
+  const key = sid+':'+ch;
+  if(bookmarks[key]) { delete bookmarks[key]; }
+  else { bookmarks[key] = true; }
+  localStorage.setItem('icse_bookmarks', JSON.stringify(bookmarks));
+  openChapter(sid, ch); // re-render
+}
+function markDone(sid, ch) {
+  const key = sid+':'+ch;
+  if(progress[key]) { delete progress[key]; }
+  else { progress[key] = true; }
+  localStorage.setItem('icse_progress', JSON.stringify(progress));
+  openSubject(sid);
+  setTimeout(() => openChapter(sid, ch), 50);
+}
+
+// ══════════════════════════════════════════════
+//  SEARCH
+// ══════════════════════════════════════════════
+function handleSearch(val) {
+  const res = document.getElementById('searchResults');
+  if(!val.trim()) { res.classList.remove('show'); return; }
+  const q = val.toLowerCase();
+  const results = [];
+  subjects.forEach(s => {
+    s.chapters.forEach(ch => {
+      if(ch.toLowerCase().includes(q) || s.name.toLowerCase().includes(q)) {
+        results.push({sid:s.id, icon:s.icon, subject:s.name, chapter:ch});
+      }
+    });
+  });
+  if(!results.length) { res.classList.remove('show'); return; }
+  res.innerHTML = results.slice(0,6).map(r=>`
+    <div class="search-result-item" onclick="openSubject('${r.sid}');setTimeout(()=>openChapter('${r.sid}','${escStr(r.chapter)}'),100);document.getElementById('searchResults').classList.remove('show');document.getElementById('heroSearch').value=''">
+      <span class="sr-icon">${r.icon}</span>
+      <div class="sr-info">
+        <div class="sr-title">${r.chapter}</div>
+        <div class="sr-sub">${r.subject}</div>
+      </div>
+      <span style="font-size:12px;color:var(--text3)">→</span>
+    </div>
+  `).join('');
+  res.classList.add('show');
+}
+function performSearch() {
+  handleSearch(document.getElementById('heroSearch').value);
+}
+document.addEventListener('click', e => {
+  if(!e.target.closest('.search-wrap')) {
+    const r = document.getElementById('searchResults');
+    if(r) r.classList.remove('show');
+  }
+});
+
+// ══════════════════════════════════════════════
+//  QUIZ
+// ══════════════════════════════════════════════
+function renderQuiz() {
+  const q = quizBank[Math.floor(Math.random() * quizBank.length)];
+  const container = document.getElementById('quizContainer');
+  const qid = Date.now();
+  container.innerHTML = `
+    <div class="quiz-box">
+      <div class="quiz-q">Q: ${q.q} <span style="font-size:11px;color:var(--text3);font-weight:400">(${q.subject})</span></div>
+      <div class="quiz-options">
+        ${q.opts.map((opt, i)=>`
+          <div class="quiz-opt" id="opt-${qid}-${i}" onclick="checkAnswer(${i},${q.ans},'${qid}')">
+            <span style="font-weight:700;color:var(--accent4)">${String.fromCharCode(65+i)}.</span> ${opt}
+          </div>
+        `).join('')}
+      </div>
+      <div class="quiz-feedback" id="qfb-${qid}"></div>
+    </div>
+    <div style="text-align:center;margin-top:16px">
+      <button class="btn-primary" onclick="renderQuiz()" style="padding:10px 22px">Next Question →</button>
+    </div>
+  `;
+}
+function checkAnswer(chosen, correct, qid) {
+  for(let i=0;i<4;i++) {
+    const el = document.getElementById(`opt-${qid}-${i}`);
+    if(!el) continue;
+    el.onclick = null;
+    if(i===correct) el.className='quiz-opt correct';
+    else if(i===chosen && chosen!==correct) el.className='quiz-opt wrong';
+    else el.style.opacity='0.5';
+  }
+  const fb = document.getElementById(`qfb-${qid}`);
+  fb.innerHTML = chosen===correct
+    ? '<span style="color:var(--accent3)">✓ Correct! Well done!</span>'
+    : `<span style="color:var(--accent)">✗ Incorrect. The correct answer is ${String.fromCharCode(65+correct)}.</span>`;
+}
+
+// ══════════════════════════════════════════════
+//  PDF DOWNLOAD (simulated)
+// ══════════════════════════════════════════════
+function downloadNotes(chapter) {
+  const content = `ICSE Class 10 Study Hub\n\nChapter: ${chapter}\n\nNotes generated on ${new Date().toLocaleDateString()}\n\n[Full formatted notes available at the website]\n\nVisit ICSE Study Hub for complete notes, formulas, and revision material.`;
+  const blob = new Blob([content], {type:'text/plain'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `ICSE-${chapter.replace(/\s+/g,'-')}-Notes.txt`;
+  a.click();
+}
+
+// ══════════════════════════════════════════════
+//  NAV
+// ══════════════════════════════════════════════
+function showHome() {
+  document.getElementById('homePage').style.display = 'block';
+  document.getElementById('subjectPage').style.display = 'none';
+  renderSubjectCards();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function toggleTheme() {
+  const html = document.documentElement;
+  const isDark = html.getAttribute('data-theme') === 'dark';
+  html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  document.querySelector('.theme-btn').textContent = isDark ? '🌙' : '☀️';
+}
+function toggleMobileNav() {
+  const nav = document.getElementById('mobileNav');
+  nav.classList.toggle('open');
+}
+</script>
+</body>
+</html>
